@@ -1,0 +1,186 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfraboproject"
+		},
+		"DS_MULTIPLE_PARQUET_accountKey": {
+			"value": ""
+		},
+		"DS_Multiple_CSV_accountKey": {
+			"value": ""
+		},
+		"DS_multiple_json_accountKey": {
+			"value": ""
+		},
+		"LS_ADLS_CSV_PARQUET_accountKey": {
+			"value": ""
+		},
+		"LS_CSV_accountKey": {
+			"value": ""
+		},
+		"LS_CSV_Source_ADLS_accountKey": {
+			"value": ""
+		},
+		"LS_JSON_accountKey": {
+			"value": ""
+		},
+		"LS_JSON_PARQUET_accountKey": {
+			"value": ""
+		},
+		"LS_Lkp_Max_Val_password": {
+			"value": ""
+		},
+		"LS_Multiple_CSV_accountKey": {
+			"value": ""
+		},
+		"LS_Multiple_Json_Source_accountKey": {
+			"value": ""
+		},
+		"LS_SINK_CSV_accountKey": {
+			"value": ""
+		},
+		"LS_SQLOnPrem_password": {
+			"value": ""
+		},
+		"LS_SQL_ADLS_accountKey": {
+			"value": ""
+		},
+		"LS_SQL_All_Tables_password": {
+			"value": ""
+		},
+		"LS_SQL_Parquet_accountKey": {
+			"value": ""
+		},
+		"LS_SQL_Server_password": {
+			"value": ""
+		},
+		"LS_SQL_table_read_password": {
+			"value": ""
+		},
+		"LS_Sink_Multiple_CSV_accountKey": {
+			"value": ""
+		},
+		"LS_Source_Multiple_JSON_accountKey": {
+			"value": ""
+		},
+		"LS_delete_accountKey": {
+			"value": ""
+		},
+		"LS_logging_connectionString": {
+			"value": ""
+		},
+		"LS_multiple_files_accountKey": {
+			"value": ""
+		},
+		"DS_MULTIPLE_PARQUET_properties_typeProperties_url": {
+			"value": "https://sinkadls002.dfs.core.windows.net/"
+		},
+		"DS_Multiple_CSV_properties_typeProperties_url": {
+			"value": "https://sinkadls002.dfs.core.windows.net/"
+		},
+		"DS_multiple_json_properties_typeProperties_url": {
+			"value": "https://sourcecsvadls001.dfs.core.windows.net/"
+		},
+		"LS_ADLS_CSV_PARQUET_properties_typeProperties_url": {
+			"value": "https://sinkadls002.dfs.core.windows.net/"
+		},
+		"LS_CSV_properties_typeProperties_url": {
+			"value": "https://sourcecsvadls001.dfs.core.windows.net/"
+		},
+		"LS_CSV_Source_ADLS_properties_typeProperties_url": {
+			"value": "https://sourcecsvadls001.dfs.core.windows.net/"
+		},
+		"LS_JSON_properties_typeProperties_url": {
+			"value": "https://sourcecsvadls001.dfs.core.windows.net/"
+		},
+		"LS_JSON_PARQUET_properties_typeProperties_url": {
+			"value": "https://sinkadls002.dfs.core.windows.net/"
+		},
+		"LS_Lkp_Max_Val_properties_typeProperties_server": {
+			"value": "DESKTOP-K0M1AJ3\\SQLEXPRESS"
+		},
+		"LS_Lkp_Max_Val_properties_typeProperties_database": {
+			"value": "RaboOnPrem"
+		},
+		"LS_Lkp_Max_Val_properties_typeProperties_userName": {
+			"value": "ashish"
+		},
+		"LS_Multiple_CSV_properties_typeProperties_url": {
+			"value": "https://sourcecsvadls001.dfs.core.windows.net/"
+		},
+		"LS_Multiple_Json_Source_properties_typeProperties_url": {
+			"value": "https://sourcecsvadls001.dfs.core.windows.net/"
+		},
+		"LS_REST_API_properties_typeProperties_url": {
+			"value": "https://retoolapi.dev/5yDVOt/data"
+		},
+		"LS_SINK_CSV_properties_typeProperties_url": {
+			"value": "https://sinkadls002.dfs.core.windows.net/"
+		},
+		"LS_SQLOnPrem_properties_typeProperties_server": {
+			"value": "DESKTOP-K0M1AJ3\\SQLEXPRESS"
+		},
+		"LS_SQLOnPrem_properties_typeProperties_database": {
+			"value": "RaboOnPrem"
+		},
+		"LS_SQLOnPrem_properties_typeProperties_userName": {
+			"value": "ashish"
+		},
+		"LS_SQL_ADLS_properties_typeProperties_url": {
+			"value": "https://sinkadls002.dfs.core.windows.net/"
+		},
+		"LS_SQL_All_Tables_properties_typeProperties_server": {
+			"value": "DESKTOP-K0M1AJ3\\SQLEXPRESS"
+		},
+		"LS_SQL_All_Tables_properties_typeProperties_database": {
+			"value": "RaboOnPrem"
+		},
+		"LS_SQL_All_Tables_properties_typeProperties_userName": {
+			"value": "ashish"
+		},
+		"LS_SQL_Parquet_properties_typeProperties_url": {
+			"value": "https://sinkadls002.dfs.core.windows.net/"
+		},
+		"LS_SQL_Server_properties_typeProperties_server": {
+			"value": "DESKTOP-K0M1AJ3\\SQLEXPRESS"
+		},
+		"LS_SQL_Server_properties_typeProperties_database": {
+			"value": "AdventureWorksDW2025"
+		},
+		"LS_SQL_Server_properties_typeProperties_userName": {
+			"value": "ashish"
+		},
+		"LS_SQL_table_read_properties_typeProperties_server": {
+			"value": "DESKTOP-K0M1AJ3\\SQLEXPRESS"
+		},
+		"LS_SQL_table_read_properties_typeProperties_database": {
+			"value": "RaboOnPrem"
+		},
+		"LS_SQL_table_read_properties_typeProperties_userName": {
+			"value": "ashish"
+		},
+		"LS_Sink_Multiple_CSV_properties_typeProperties_url": {
+			"value": "https://sinkadls002.dfs.core.windows.net/"
+		},
+		"LS_Source_Multiple_JSON_properties_typeProperties_url": {
+			"value": "https://sourcecsvadls001.dfs.core.windows.net/"
+		},
+		"LS_delete_properties_typeProperties_url": {
+			"value": "https://sinkadls002.dfs.core.windows.net/"
+		},
+		"LS_multiple_files_properties_typeProperties_url": {
+			"value": "https://sourcecsvadls001.dfs.core.windows.net/"
+		},
+		"sch_event_storage_properties_typeProperties_scope": {
+			"value": "/subscriptions/94c08fde-8de9-48aa-99e8-f400183ddc83/resourceGroups/rg_raboproject/providers/Microsoft.Storage/storageAccounts/sourcecsvadls001"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
