@@ -1,0 +1,21 @@
+{
+	"name": "LS_SQLOnPrem",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "DESKTOP-K0M1AJ3\\SQLEXPRESS",
+			"database": "RaboOnPrem",
+			"encrypt": "optional",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "ashish",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJlYWE4Y2M4MC1mZGZhLTRmOTQtODg4YS03MmM1ZjYzMTI4MzYiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "SelfHostedIntegrationRunTime",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"name": "SelfHostedIntegrationRunTime",
+	"properties": {
+		"type": "SelfHosted",
+		"description": "sql to cloud"
+	}
+}

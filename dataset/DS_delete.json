@@ -1,0 +1,19 @@
+{
+	"name": "DS_delete",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_delete",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Binary",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "industry_sic - Copy.csv",
+				"fileSystem": "mutliplecsv"
+			}
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

@@ -1,0 +1,44 @@
+{
+	"name": "PL_SP_customer",
+	"properties": {
+		"activities": [
+			{
+				"name": "SP_customers",
+				"type": "SqlServerStoredProcedure",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"storedProcedureName": "[dbo].[InsertCustomer]",
+					"storedProcedureParameters": {
+						"CustomerID": {
+							"value": "4",
+							"type": "Int32"
+						},
+						"FirstName": {
+							"value": "abc",
+							"type": "String"
+						},
+						"LastName": {
+							"value": "xyz",
+							"type": "String"
+						}
+					}
+				},
+				"linkedServiceName": {
+					"referenceName": "LS_SQL_Server",
+					"type": "LinkedServiceReference"
+				}
+			}
+		],
+		"annotations": [],
+		"lastPublishTime": "2026-11-07T06:07:48Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

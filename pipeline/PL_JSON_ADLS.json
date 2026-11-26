@@ -1,0 +1,234 @@
+{
+	"name": "PL_JSON_ADLS",
+	"properties": {
+		"activities": [
+			{
+				"name": "CP_JSON_ADLS",
+				"description": "json to adls copy",
+				"type": "Copy",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"source": {
+						"type": "RestSource",
+						"httpRequestTimeout": "00:01:40",
+						"requestInterval": "00.00:00:00.010",
+						"requestMethod": "GET",
+						"paginationRules": {
+							"supportRFC5988": "true"
+						}
+					},
+					"sink": {
+						"type": "ParquetSink",
+						"storeSettings": {
+							"type": "AzureBlobFSWriteSettings"
+						},
+						"formatSettings": {
+							"type": "ParquetWriteSettings"
+						}
+					},
+					"enableStaging": false,
+					"translator": {
+						"type": "TabularTranslator",
+						"mappings": [
+							{
+								"source": {
+									"path": "$['id']"
+								},
+								"sink": {
+									"name": "id",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['Sku']"
+								},
+								"sink": {
+									"name": "Sku",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['TP 1']"
+								},
+								"sink": {
+									"name": "TP1",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['TP 2']"
+								},
+								"sink": {
+									"name": "TP2",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['index']"
+								},
+								"sink": {
+									"name": "index",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['Weight']"
+								},
+								"sink": {
+									"name": "Weight",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['Catalog']"
+								},
+								"sink": {
+									"name": "Catalog",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['MRP Old']"
+								},
+								"sink": {
+									"name": "MRPOld",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['Ajio MRP']"
+								},
+								"sink": {
+									"name": "AjioMRP",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['Category']"
+								},
+								"sink": {
+									"name": "Category",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['Style Id']"
+								},
+								"sink": {
+									"name": "StyleId",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['Paytm MRP']"
+								},
+								"sink": {
+									"name": "PaytmMRP",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['Amazon MRP']"
+								},
+								"sink": {
+									"name": "AmazonMRP",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['Myntra MRP']"
+								},
+								"sink": {
+									"name": "MyntraMRP",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['Flipkart MRP']"
+								},
+								"sink": {
+									"name": "FlipkartMRP",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['Limeroad MRP']"
+								},
+								"sink": {
+									"name": "LimeroadMRP",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['Snapdeal MRP']"
+								},
+								"sink": {
+									"name": "SnapdealMRP",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['Final MRP Old']"
+								},
+								"sink": {
+									"name": "FinalMRPOld",
+									"type": "string"
+								}
+							},
+							{
+								"source": {
+									"path": "$['Amazon FBA MRP']"
+								},
+								"sink": {
+									"name": "AmazonFBAMRP",
+									"type": "string"
+								}
+							}
+						],
+						"collectionReference": ""
+					}
+				},
+				"inputs": [
+					{
+						"referenceName": "DS_REST_API",
+						"type": "DatasetReference"
+					}
+				],
+				"outputs": [
+					{
+						"referenceName": "DS_JSON_PARQUET",
+						"type": "DatasetReference"
+					}
+				]
+			}
+		],
+		"annotations": [],
+		"lastPublishTime": "2026-10-31T18:31:35Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

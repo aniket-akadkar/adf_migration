@@ -1,0 +1,16 @@
+{
+	"name": "adfraboproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "3c4c886c-a741-4821-a95a-f78cee7ea362",
+		"tenantId": "1ed37ea3-c0c1-40ce-b0e7-c9de4574dbdc"
+	}
+}
